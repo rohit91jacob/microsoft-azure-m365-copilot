@@ -7,6 +7,6 @@
     "azurite": "azurite-blob --silent --loose --skipApiVersionCheck --location .azurite --blobHost 127.0.0.1 --blobPort 10000"
   },
   "devDependencies": {
-    "azurite": "3.37.0"
+    "azurite": "3.38.0"
   }
 }
